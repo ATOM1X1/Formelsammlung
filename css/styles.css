@@ -1,0 +1,295 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+html {
+    font-size: 62.5%;
+    overflow: clip;
+}
+
+:root {
+    --white-text: #f8f9fa;
+    --dark-gray-text: #212529;
+
+    --tint-chemistry: #da77f2;
+    --base-chemistry: #be4bdb;
+    --dark-chemistry: #9c36b5;
+
+    --tint-maths: #8ce99a;
+    --base-maths: #51cf66;
+    --dark-maths: #2f9e44;
+
+    --tint-physics: #fab005;
+    --base-physics: #f08c00;
+    --dark-physics: #e67700;
+
+    --font-weight-min: 100;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+    --font-weight-max: 900;
+    --line-height-tight: 1.2;
+    --line-height-normal: 1.5;
+    --font-reg: 'Inter';
+    --font-logo: 'Offside';
+}
+
+body {
+    /*background: linear-gradient(90deg, rgba(81, 207, 102, 0.5), #ffffff 25% 75%, rgba(190, 75, 219, 0.4));*/
+    color: var(--dark-gray-text);
+    font-family: var(--font-reg), sans-serif;
+}
+
+.container {
+    width: 95%;
+    height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 18rem;
+    overflow: auto;
+}
+
+.navbar-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-flex-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+h1, h2, h3 {
+    font-weight: var(--font-weight-bold);
+    letter-spacing: -1.8px;
+    line-height: var(--line-height-tight);
+}
+
+h1 {
+    text-align: center;
+    font-size: 8rem;
+}
+
+h2 {
+    font-size: 5.6rem;
+}
+
+h3 {
+    font-size: 4.4rem;
+}
+
+h4 {
+    font-size: 3.6rem;
+}
+
+p, a {
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-normal);
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+    color: var(--dark-gray-text);
+}
+
+p {
+    font-size: 1.8rem;
+}
+
+img {
+    width: 30px;
+}
+
+span {
+    display: inline-block;
+}
+
+ul, ol{
+    list-style: none;
+}
+
+.main-btn {
+    font-weight: var(--font-weight-bold);
+    font-size: 2.6rem;
+    text-decoration: none;
+    padding: 1.2rem 2rem;
+    transition: ease-in;
+    transition-duration: 200ms;
+    border-radius: 1.6rem;
+}
+
+.logo-btn {
+    font-weight: var(--font-weight-bold);
+    font-size: 2.6rem;
+    text-decoration: none;
+}
+
+.btn-phy:link, .btn-phy:visited {
+    color: var(--white-text);
+    border: 2px solid var(--base-physics);
+    background-color: var(--base-physics);
+}
+
+.btn-phy:hover, .btn-phy:active {
+    color: var(--base-physics);
+    background-color: transparent;
+}
+
+.btn-mth:link, .btn-mth:visited {
+    color: var(--white-text);
+    border: 2px solid var(--base-maths);
+    background-color: var(--base-maths);
+}
+
+.btn-mth:hover, .btn-mth:active {
+    color: var(--base-maths);
+    background-color: transparent;
+}
+
+.btn-ch:link, .btn-ch:visited {
+    color: var(--white-text);
+    border: 2px solid var(--base-chemistry);
+    background-color: var(--base-chemistry);
+}
+
+.btn-ch:hover, .btn-ch:active {
+    color: var(--base-chemistry);
+    background-color: transparent;
+}
+
+.grad-text{
+    /*background-image: linear-gradient(to top right, #be4bdb 30%, #51cf66 55%);*/
+    color: var(--tint-chemistry);
+    font-size: 3.6rem;
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-logo), sans-serif;
+}
+
+.grad-background {
+    background:
+            radial-gradient(20rem at right 80%, var(--base-maths) 30%, transparent),
+            radial-gradient(25rem at top, var(--base-physics), transparent),
+            radial-gradient(20rem at left 80%, var(--base-chemistry) 40%, transparent);
+    padding: 0 1rem 0;
+    border-radius: 8px;
+    color: var(--white-text);
+}
+
+.main-btn-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+.main-btn-foot-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.main-btn-foot {
+    font-weight: var(--font-weight-medium);
+    font-size: 2rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+
+.empty {
+    width: 30px;
+}
+
+.main-btn-foot:link, .main-btn-foot:visited {
+    color: var(--dark-gray-text);
+}
+
+.main-btn-foot:hover, .main-btn-foot:active {
+    color: var(--dark-gray-text);
+}
+
+.group{
+    height: 100rem;
+    width: 95%;
+    position: absolute;
+    z-index: -1;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    overflow: visible;
+    animation: spin 60s linear infinite;
+}
+
+.formula-wrapper {
+    position: absolute;
+    flex: 0 0 5rem;
+    height: 18em;
+    width: 18em;
+    text-align: center;
+    align-content: center;
+}
+
+.black-wrapper {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    font-size: 15rem;
+    align-content: center;
+    text-shadow: rgba(240, 240, 240) 1px 0 10px;
+    background-color: rgb(0 0 0);
+    opacity: 0;
+    z-index: -1;
+}
+
+@keyframes spin {
+    from{
+        translate: 0;
+    }
+
+    to{
+        translate: 0 100%;
+    }
+}
+
+@keyframes rotationClockwise {
+    from{rotate: 0}
+    to{rotate: 360deg}
+}
+
+@keyframes rotationCounterClockwise {
+    from{rotate: 0}
+    to{rotate: -360deg}
+}
+
+@keyframes fadeIn {
+    from{
+        opacity: 0;
+    }
+
+    to{
+        opacity: 60%;
+    }
+}
+
+@keyframes fadeOut {
+    from{
+        opacity: 60%;
+    }
+
+    to{
+        opacity: 0;
+    }
+}

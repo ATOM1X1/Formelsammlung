@@ -1,0 +1,53 @@
+.subjects-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 4rem;
+}
+
+.header-wrapper {
+    width: 95%;
+    margin: 2rem auto 0;
+}
+
+.grid-physics {
+    display: grid;
+    grid-gap: 1.5rem;
+}
+
+.grid-maths {
+    display: grid;
+}
+
+.grid-chemistry {
+    display: grid;
+}
+
+.subject-heading-physics {
+    padding: 4px 5rem;
+    color: var(--dark-gray-text);
+    background: linear-gradient(90deg, var(--tint-physics), transparent 80%);
+}
+
+.subject-heading-maths {
+    padding: 0 4px;
+}
+
+.subject-heading-chemistry {
+    padding: 0 4px;
+}
+
+.domain-heading-physics {
+    padding: 4px 5rem;
+    color: var(--dark-gray-text);
+    background: linear-gradient(90deg, var(--dark-physics), transparent 80%);
+}
+
+.domain-heading-maths {
+    padding: 0 4px;
+}
+
+.domain-heading-chemistry {
+    padding: 0 4px;
+}
