@@ -1,7 +1,7 @@
 let formulas: HTMLImageElement[] = [];
 
 function createFormulas() {
-    const mainContainer: HTMLElement = document.querySelector("header");
+    const mainContainer: HTMLElement = document.querySelector(".main-header-wrapper");
     const formulaContainer: HTMLDivElement = document.createElement("div");
     formulaContainer.classList.add("group");
     const secondContainer: HTMLDivElement = document.createElement("div");
@@ -34,7 +34,7 @@ function createFormulas() {
         }
         secondContainer.append(formulas[i]);
     }
-    formulaContainer.style.top = "-111.7rem"
+    formulaContainer.style.top = `-100vh`;
     document.querySelector(".container").insertBefore(formulaContainer, mainContainer);
     document.querySelector(".container").insertBefore(secondContainer, mainContainer);
 }

@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+:root {
+    --white-text: #f8f9fa;
+    --dark-gray-text: #212529;
+
+    --tint-chemistry: #da77f2;
+    --base-chemistry: #be4bdb;
+    --dark-chemistry: #9c36b5;
+
+    --tint-maths: #8ce99a;
+    --base-maths: #51cf66;
+    --dark-maths: #2f9e44;
+
+    --tint-physics: #fab005;
+    --base-physics: #f08c00;
+    --dark-physics: #e67700;
+
+    --font-weight-min: 100;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+    --font-weight-max: 900;
+    --line-height-tight: 1.2;
+    --line-height-normal: 1.5;
+    --font-reg: 'Inter';
+    --font-logo: 'Offside';
+}
+
+body {
+    /*background: linear-gradient(90deg, rgba(81, 207, 102, 0.5), #ffffff 25% 75%, rgba(190, 75, 219, 0.4));*/
+    color: var(--dark-gray-text);
+    font-family: var(--font-reg), sans-serif;
+}
+
+h1, h2, h3 {
+    font-weight: var(--font-weight-bold);
+    letter-spacing: -1.8px;
+    line-height: var(--line-height-tight);
+}
+
+h1 {
+    text-align: center;
+    font-size: 8rem;
+}
+
+h2 {
+    font-size: 5.6rem;
+}
+
+h3 {
+    font-size: 4.4rem;
+}
+
+h4 {
+    font-size: 3.6rem;
+}
+
+h5 {
+    font-size: 2.6rem;
+}
+
+p, a {
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-normal);
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+    color: var(--dark-gray-text);
+}
+
+p {
+    font-size: 1.8rem;
+}
+
+img {
+    width: 30px;
+}
+
+span {
+    display: inline-block;
+}
+
+ul, ol{
+    list-style: none;
+}
+
+.navbar-wrapper {
+    width: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-btn {
+    font-weight: var(--font-weight-bold);
+    font-size: 2.6rem;
+    text-decoration: none;
+}
+
+.grad-text{
+    /*background-image: linear-gradient(to top right, #be4bdb 30%, #51cf66 55%);*/
+    color: var(--tint-chemistry);
+    font-size: 3.6rem;
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-logo), sans-serif;
+}
+
+.grad-background {
+    background:
+            radial-gradient(20rem at right 80%, var(--base-maths) 30%, transparent),
+            radial-gradient(25rem at top, var(--base-physics), transparent),
+            radial-gradient(20rem at left 80%, var(--base-chemistry) 40%, transparent);
+    padding: 0 1rem 0;
+    border-radius: 8px;
+    color: var(--white-text);
+}
+
+/*
+    dummy for alignment purposes
+*/
+.empty {
+    width: 30px;
+}

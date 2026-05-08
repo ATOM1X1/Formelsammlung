@@ -1,0 +1,160 @@
+.container {
+    width: 95%;
+    height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 18rem;
+}
+
+body {
+    overflow: hidden;
+}
+
+body::-webkit-scrollbar{
+    display: none;
+}
+
+/*
+### Main elements
+*/
+
+.main-flex-wrapper {
+    width: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.main-header-wrapper {
+    width: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-wrapper {
+    width: inherit;
+}
+
+/*
+### Buttons
+*/
+
+.main-btn-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+.main-btn {
+    font-weight: var(--font-weight-bold);
+    font-size: 2.6rem;
+    text-decoration: none;
+    padding: 1.2rem 2rem;
+    transition: ease-in;
+    transition-duration: 200ms;
+    border-radius: 1.6rem;
+}
+
+.main-btn-foot-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.main-btn-foot {
+    font-weight: var(--font-weight-medium);
+    font-size: 2rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+
+.main-btn-foot:link, .main-btn-foot:visited {
+    color: var(--dark-gray-text);
+}
+
+.main-btn-foot:hover, .main-btn-foot:active {
+    color: var(--dark-gray-text);
+}
+
+.btn-phy:link, .btn-phy:visited {
+    color: var(--white-text);
+    border: 2px solid var(--base-physics);
+    background-color: var(--base-physics);
+}
+
+.btn-phy:hover, .btn-phy:active {
+    color: var(--base-physics);
+    background-color: transparent;
+}
+
+.btn-mth:link, .btn-mth:visited {
+    color: var(--white-text);
+    border: 2px solid var(--base-maths);
+    background-color: var(--base-maths);
+}
+
+.btn-mth:hover, .btn-mth:active {
+    color: var(--base-maths);
+    background-color: transparent;
+}
+
+.btn-ch:link, .btn-ch:visited {
+    color: var(--white-text);
+    border: 2px solid var(--base-chemistry);
+    background-color: var(--base-chemistry);
+}
+
+.btn-ch:hover, .btn-ch:active {
+    color: var(--base-chemistry);
+    background-color: transparent;
+}
+
+.group{
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    overflow: visible;
+    animation: spin 60s linear infinite;
+    position: absolute;
+}
+
+.formula-wrapper {
+    position: absolute;
+    flex: 0 0 5rem;
+    height: 18em;
+    width: 18em;
+    text-align: center;
+    align-content: center;
+}
+
+@keyframes spin {
+    from{
+        translate: 0;
+    }
+
+    to{
+        translate: 0 100%;
+    }
+}
+
+@keyframes rotationClockwise {
+    from{rotate: 0}
+    to{rotate: 360deg}
+}
+
+@keyframes rotationCounterClockwise {
+    from{rotate: 0}
+    to{rotate: -360deg}
+}

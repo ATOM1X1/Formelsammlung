@@ -1,6 +1,6 @@
 var formulas = [];
 function createFormulas() {
-    var mainContainer = document.querySelector("header");
+    var mainContainer = document.querySelector(".main-header-wrapper");
     var formulaContainer = document.createElement("div");
     formulaContainer.classList.add("group");
     var secondContainer = document.createElement("div");
@@ -35,7 +35,7 @@ function createFormulas() {
         }
         secondContainer.append(formulas[i]);
     }
-    formulaContainer.style.top = "-111.7rem";
+    formulaContainer.style.top = "-100vh";
     document.querySelector(".container").insertBefore(formulaContainer, mainContainer);
     document.querySelector(".container").insertBefore(secondContainer, mainContainer);
 }
