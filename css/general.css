@@ -7,9 +7,13 @@
 
 html {
     font-size: 62.5%;
+    background-color: var(--background-light);
 }
 
 :root {
+    --background-light: #fcfcfc;
+    --background-dark: #212529;
+
     --white-text: #f8f9fa;
     --dark-gray-text: #212529;
 
@@ -37,9 +41,12 @@ html {
 }
 
 body {
-    /*background: linear-gradient(90deg, rgba(81, 207, 102, 0.5), #ffffff 25% 75%, rgba(190, 75, 219, 0.4));*/
     color: var(--dark-gray-text);
     font-family: var(--font-reg), sans-serif;
+}
+
+body::-webkit-scrollbar{
+    display: none;
 }
 
 h1, h2, h3 {
@@ -50,7 +57,7 @@ h1, h2, h3 {
 
 h1 {
     text-align: center;
-    font-size: 8rem;
+    font-size: clamp(4rem, 5vw + 1rem, 11rem);
 }
 
 h2 {
@@ -97,7 +104,7 @@ ul, ol{
 }
 
 .navbar-wrapper {
-    width: inherit;
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -105,13 +112,14 @@ ul, ol{
 
 .logo-btn {
     font-weight: var(--font-weight-bold);
-    font-size: 2.6rem;
+    font-size: clamp(2rem, 2vw, 3.6rem);
     text-decoration: none;
 }
 
 .grad-text{
-    /*background-image: linear-gradient(to top right, #be4bdb 30%, #51cf66 55%);*/
-    color: var(--tint-chemistry);
+    background-image: linear-gradient(var(--tint-chemistry) 45%, var(--tint-chemistry), var(--tint-maths) 70%);
+    background-clip: text;
+    color: transparent;
     font-size: 3.6rem;
     font-weight: var(--font-weight-bold);
     font-family: var(--font-logo), sans-serif;
