@@ -28,8 +28,7 @@ function searchOnPage() {
             blackBox.style.zIndex = "-1";
         }, 1300);
     });
-    // if(document.body.innerHTML.search(query) != -1){
-    //
-    // }
+    if (document.body.innerHTML.search(query) != -1) {
+    }
 }
 searchOnPage();

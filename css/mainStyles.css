@@ -73,14 +73,6 @@ body {
     gap: 3px;
 }
 
-.main-btn-foot:link, .main-btn-foot:visited {
-    color: var(--dark-gray-text);
-}
-
-.main-btn-foot:hover, .main-btn-foot:active {
-    color: var(--dark-gray-text);
-}
-
 .btn-phy:link, .btn-phy:visited {
     color: var(--white-text);
     border: 2px solid var(--base-physics);

@@ -7,7 +7,6 @@
 
 html {
     font-size: 62.5%;
-    background-color: var(--background-light);
 }
 
 :root {
@@ -16,6 +15,10 @@ html {
 
     --white-text: #f8f9fa;
     --dark-gray-text: #212529;
+
+    --gray-tint: #c1c1c1;
+    --dark-grid-lines: #2b2b2b;
+    --light-grid-lines: #e6e6e6;
 
     --tint-chemistry: #da77f2;
     --base-chemistry: #be4bdb;
@@ -42,7 +45,16 @@ html {
 
 body {
     color: var(--dark-gray-text);
+    background-color: var(--background-light);
     font-family: var(--font-reg), sans-serif;
+}
+
+.dark-mode {
+    color: var(--white-text);
+    background:
+            repeating-linear-gradient(var(--dark-grid-lines), var(--dark-grid-lines) 1px, transparent 1px, transparent 4rem),
+            repeating-linear-gradient(to right, var(--dark-grid-lines), var(--dark-grid-lines) 1px, transparent 1px, transparent 4rem),
+            var(--background-dark);
 }
 
 body::-webkit-scrollbar{
@@ -117,7 +129,9 @@ ul, ol{
 }
 
 .grad-text{
-    background-image: linear-gradient(var(--tint-chemistry) 45%, var(--tint-chemistry), var(--tint-maths) 70%);
+    background-image:
+            radial-gradient(12vw at bottom left, var(--base-maths) 80%, transparent),
+            radial-gradient(12vw at top right, var(--base-chemistry) 80%, transparent);
     background-clip: text;
     color: transparent;
     font-size: 3.6rem;
@@ -127,9 +141,9 @@ ul, ol{
 
 .grad-background {
     background:
-            radial-gradient(20rem at right 80%, var(--base-maths) 30%, transparent),
-            radial-gradient(25rem at top, var(--base-physics), transparent),
-            radial-gradient(20rem at left 80%, var(--base-chemistry) 40%, transparent);
+            radial-gradient(16vw at right 80%, var(--base-maths) 30%, transparent),
+            radial-gradient(22vw at top, var(--base-physics), transparent),
+            radial-gradient(16vw at left 80%, var(--base-chemistry) 40%, transparent);
     padding: 0 1rem 0;
     border-radius: 8px;
     color: var(--white-text);
@@ -139,5 +153,39 @@ ul, ol{
     dummy for alignment purposes
 */
 .empty {
-    width: 30px;
+    width: 4rem;
+}
+
+#color-switch{
+    height: 4rem;
+    width: 4rem;
+    border: none;
+    border-radius: 50%;
+    background: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#color-switch:hover, #color-switch:active {
+    transition: ease-in-out 150ms;
+    background-color: var(--gray-tint);
+}
+
+#color-switch svg{
+    fill: var(--background-dark);
+}
+
+#color-switch svg:last-child {
+    display: none;
+}
+
+.dark-mode #color-switch svg:first-child {
+    display: none;
+}
+
+.dark-mode #color-switch svg:last-child {
+    fill: var(--background-light);
+    display: block;
 }
